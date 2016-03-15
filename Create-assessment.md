@@ -9,7 +9,7 @@ Request
 
 Field             | Description
 ------------------|------------
-`Observations`    | An `array` of observations made by the `assessor` in specified order. A single observation can be `seen`, `not seen` or `not rated`
+`Observations`    | An array of observations made by the assessor in specified order. A single observation can be `seen`, `not seen` or `not rated`.
 
 ### Example
 
