@@ -1,5 +1,3 @@
-Fetch assessment
-======================
 ``` GET /assessments/{id}```
 
 Reponse
