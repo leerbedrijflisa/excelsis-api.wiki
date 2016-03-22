@@ -1,4 +1,4 @@
-Assessments GET Single
+Fetch assessment
 ======================
 ``` GET /assessments/{id}```
 
