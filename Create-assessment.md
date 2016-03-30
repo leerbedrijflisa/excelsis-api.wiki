@@ -45,7 +45,7 @@ Request:
 ```
 Result:
 ```
-  {
+ {
 	"id": "e2b0dc49-95e8-4a4e-ab00-8e73ba6e6a05",
 	"studentName": "Wilco Bakker",
 	"studentNumber": "99027394",
