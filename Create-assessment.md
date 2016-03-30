@@ -40,7 +40,12 @@ Request:
 		"not seen",
 		"seen",
 		"not rated"
-	]
+	],
+        "results" : [{
+		"excellent" : [ 0, 17, 4 ],
+		"pass" : [ 2, 17 ],
+		"fail" : [ 3, 18 ]
+        }]
  }
 ```
 Result:
@@ -63,6 +68,11 @@ Result:
 		"not seen",
 		"seen",
 		"not rated"
-	]
+	],
+        "results" : [{
+		"excellent" : [ 0, 17, 4 ],
+		"pass" : [ 2, 17 ],
+		"fail" : [ 3, 18 ]
+        }]
  }
 ```
