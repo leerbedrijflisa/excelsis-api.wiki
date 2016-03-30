@@ -8,7 +8,7 @@ Request
 ### Data fields
 
 Field             | Description									| ???		| Allowed values
-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+------------------|-----------------------------------------------------------------------------|---------------|-------------------------------------------------------------------
 `studentName`     | The number of the student where the assessment belongs to.			| Optional	| Letters and spaces.
 `studentNumber`   | The number of the student where the assessment belongs to.			| Optional	| An eight digit number.
 `crebo`           | The unique number assigned to the course the exam belongs to.		| Optional	| A five digit number.
@@ -24,81 +24,45 @@ Field             | Description									| ???		| Allowed values
 Request:
 ```
   {
-
 	"studentName": "Wilco Bakker",
-
 	"studentNumber": "99027394",
-
 	"crebo": 12345,
-
 	"cohort": 2016,
-
 	"examSubject": "Applicatie Ontwikkelaar",
-
 	"examName": "Developing an application",
-
 	"assessors": [
-
 			"Meneer Ronkes",
-
 			"Meneer Snoek"
-
 	],
-
 	"assessed": "2016-3-29T09:02:00Z",
-
 	"observations": [
-
 		"seen",
-
 		"not seen",
-
 		"seen",
-
 		"not rated"
-
 	]
-
  }
 ```
 Result:
 ```
   {
-
 	"id": "e2b0dc49-95e8-4a4e-ab00-8e73ba6e6a05",
 	"studentName": "Wilco Bakker",
-
 	"studentNumber": "99027394",
-
 	"crebo": 12345,
-
 	"cohort": 2016,
-
 	"examSubject": "Applicatie Ontwikkelaar",
-
 	"examName": "Developing an application",
-
 	"assessors": [
-
 		"Meneer Ronkes",
-
 		"Meneer Snoek"
-
 	],
-
 	"assessed": "2016-3-29T09:02:00Z",
-
 	"observations": [
-
 		"seen",
-
 		"not seen",
-
 		"seen",
-
 		"not rated"
-
 	]
-
  }
 ```
