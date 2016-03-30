@@ -69,10 +69,10 @@ Result:
 		"seen",
 		"not rated"
 	],
-        "norm" : [{
+	"norm" : [{
 		"excellent" : [ 0, 17, 4 ],
 		"pass" : [ 2, 17 ],
 		"fail" : [ 3, 18 ]
-        }]
+	}]
  }
 ```
