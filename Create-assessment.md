@@ -23,7 +23,7 @@ Field             | Description									| ???		| Allowed values
 
 Request:
 ```
-  {
+ {
 	"studentName": "Wilco Bakker",
 	"studentNumber": "99027394",
 	"crebo": 12345,
