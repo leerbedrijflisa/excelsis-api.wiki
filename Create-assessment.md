@@ -18,7 +18,7 @@ Field             | Description									| ???		| Allowed values
 `assessor`        | A list of all the assessors that where present during the assessment. 	| Optional	| An array containing strings which exist of letters and spaces.
 `assessed`	  | The date and time when the assessment was taken.				| Optional	| UTC time.
 `observations`    | An array of observations made by the assessor in order of the exam.		| Optional	| An array containing strings with `seen`, `not seen` or `not rated`.
-`norm`            |                                                                             | Optional      | 
+`norm`            | The minimum requirements to score the specific result                       | Optional      | 
 ### Example
 
 Request:
