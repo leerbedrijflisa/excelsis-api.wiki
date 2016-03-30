@@ -41,7 +41,7 @@ Request:
 		"seen",
 		"not rated"
 	],
-        "results" : [{
+        "norm" : [{
 		"excellent" : [ 0, 17, 4 ],
 		"pass" : [ 2, 17 ],
 		"fail" : [ 3, 18 ]
@@ -69,7 +69,7 @@ Result:
 		"seen",
 		"not rated"
 	],
-        "results" : [{
+        "norm" : [{
 		"excellent" : [ 0, 17, 4 ],
 		"pass" : [ 2, 17 ],
 		"fail" : [ 3, 18 ]
