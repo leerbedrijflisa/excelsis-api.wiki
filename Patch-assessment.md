@@ -1,0 +1,27 @@
+``` PATCH /assessments/{id}```
+
+Request
+-------
+
+Field             | Description									| Allowed		| Allowed values
+------------------|-----------------------------------------------------------------------------|---------------|-------------------------------------------------------------------
+`id`			  | The id of the assessment.											| No	|
+`studentName`     | The number of the student where the assessment belongs to.			| Yes	| Letters and spaces.
+`studentNumber`   | The number of the student where the assessment belongs to.			| Yes	| An eight digit number.
+`crebo`           | The unique number assigned to the course the exam belongs to.		| Yes	| A five digit number.
+`cohort`          | The year the students that need to take exam started their course.		| Yes	| A year between 1900 and 2099.
+`examSubject`  	  | The name of the subject of the exam.					| Yes	| Text.
+`examName`	  | The name of the exam.							| Yes	| Text.
+`assessor`        | A list of all the assessors that where present during the assessment. 	| Yes	| An array containing strings which exist of letters and spaces.
+`assessed`	  | The date and time when the assessment was taken.				| Yes	| UTC time.
+`observations`    | An array of observations made by the assessor in order of the exam.		| Yes	| An array containing strings with `seen`, `not seen` or `not rated`.
+
+Example
+-------
+```JSON
+[{
+    "action": "replace",
+    "field": "observations",
+    "value": ["not rated", "not seen", "seen", "not seen"]
+}]
+```
