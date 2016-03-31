@@ -41,16 +41,16 @@ Result:
 		"seen",
 		"not rated"
 	],
-    "ratings": [
-    	"excellent",
-        "fail",
-        "pass",
-        "fail"
-    ],
-    "norm" : [{
-	"excellent" : [ 0, 17, 4 ],
-	"pass" : [ 2, 17 ],
-	"fail" : [ 3, 18 ]
-    }]
+	"ratings": [
+		"excellent",
+		"fail",
+        		"pass",
+        		"fail"
+	],
+	"norm" : [{
+		"excellent" : [ 0, 17, 4 ],
+		"pass" : [ 2, 17 ],
+		"fail" : [ 3, 18 ]
+	}]
  }
 ```
