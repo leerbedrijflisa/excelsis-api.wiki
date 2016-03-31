@@ -17,16 +17,40 @@ Field 		  | Description
 `observations`    | An array of observations made by the assessor in order of the exam.
 `ratings` 	  | An array of ratings of the observations.
 `norm`            | The minimum requirements to score the specific result.
-##Example
+
+Example
 -------
-```JSON
-{
-  "id": "cb76ec97-1356-4288-882b-672f66af101b",
-  "observations": [
-    "seen",
-    "not seen",
-    "not rated",
-    "seen"
-  ]
-}
+Result:
+```
+ {
+	"id": "e2b0dc49-95e8-4a4e-ab00-8e73ba6e6a05",
+	"studentName": "Wilco Bakker",
+	"studentNumber": "99027394",
+	"crebo": 12345,
+	"cohort": 2016,
+	"examSubject": "Applicatie Ontwikkelaar",
+	"examName": "Developing an application",
+	"assessors": [
+		"Meneer Ronkes",
+		"Meneer Snoek"
+	],
+	"assessed": "2016-3-29T09:02:00Z",
+	"observations": [
+		"seen",
+		"not seen",
+		"seen",
+		"not rated"
+	],
+    "ratings": [
+    	"excellent",
+        "fail",
+        "pass",
+        "fail"
+    ]
+	"norm" : [{
+		"excellent" : [ 0, 17, 4 ],
+		"pass" : [ 2, 17 ],
+		"fail" : [ 3, 18 ]
+	}]
+ }
 ```
