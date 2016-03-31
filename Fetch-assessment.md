@@ -46,7 +46,7 @@ Result:
         "fail",
         "pass",
         "fail"
-    ]
+    ],
 	"norm" : [{
 		"excellent" : [ 0, 17, 4 ],
 		"pass" : [ 2, 17 ],
