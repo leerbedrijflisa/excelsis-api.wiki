@@ -15,6 +15,7 @@ Field             | Description									| Allowed		| Allowed values
 `assessor`        | A list of all the assessors that where present during the assessment. 	| Yes	| An array containing strings which exist of letters and spaces.
 `assessed`	  | The date and time when the assessment was taken.				| Yes	| UTC time.
 `observations`    | An array of observations made by the assessor in order of the exam.		| Yes	| An array containing strings with `seen`, `not seen` or `not rated`.
+`ratings`   | An array of ratings of the observations in oder of the exam. | Yes | An array containing string with `excellent`, `pass` or `fail`.
 
 Example
 -------
