@@ -16,7 +16,7 @@ Field             | Description									| Allowed		| Allowed values
 `assessed`	  | The date and time when the assessment was taken.				| Yes	| UTC time.
 `observations`    | An array of observations made by the assessor in order of the exam.		| Yes	| An array containing strings with `seen`, `not seen` or `not rated`.
 `ratings`   | An array of ratings of the observations in oder of the exam. | No | An array containing string with `excellent`, `pass` or `fail`.
-`norm`      | For `excellent` result : [ maximum fail results, minimum pass results, minimum excellent results ]. For `pass` result : [ maximum fail results, minumum pass/excellent results ]. For `fail` result : [ minimum fail results, maximum pass/excellent results ] | No
+`norm`      | The minimum requirements to score the specific result. | No | For `excellent` result : [ maximum fail results, minimum pass results, minimum excellent results ]. For `pass` result : [ maximum fail results, minumum pass/excellent results ]. For `fail` result : [ minimum fail results, maximum pass/excellent results ].
 
 Example
 -------
