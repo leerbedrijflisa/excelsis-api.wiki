@@ -4,5 +4,5 @@
   * [`GET` all](List assessments)
   * [`GET` single](Fetch assessment)
   * [`POST`](Create assessment)
-  * [`PATCH`](Edit assessment)
+  * [`PATCH`](Patch assessment)
   * [`DELETE`](Delete assessment)
