@@ -1,3 +1,9 @@
+Iteratie 3
+==========
+
+* The filter is done with Linq as table storage doesn't have all the needed funtions we need to filter.
+* Criteria and observations can't be validated as of yet as the Lisa.Common doesn't support it yet.
+
 Iteratie 2
 ===========
 
