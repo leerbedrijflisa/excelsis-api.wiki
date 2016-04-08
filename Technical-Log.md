@@ -1,8 +1,9 @@
 Iteratie 3
 ==========
 
-* The filter is done with Linq as table storage doesn't have all the needed funtions we need to filter.
+* The filter is done with by the web api and not the database as table storage doesn't have all the needed funtions we need to filter.
 * Criteria and observations can't be validated as of yet as the Lisa.Common doesn't support it yet.
+* By the filter `OR` is an `,` and `AND` is an `;` as you can't use `+` in a query string.
 
 Iteratie 2
 ===========
