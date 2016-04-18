@@ -35,18 +35,11 @@ Result:
 		"Meneer Snoek"
 	],
 	"assessed": "2016-3-29T09:02:00Z",
-	"observations": [
-		"seen",
-		"not seen",
-		"seen",
-		"not rated"
-	],
-	"ratings": [
-		"excellent",
-		"fail",
-        		"pass",
-        		"fail"
-	],
+	"observations": [{
+		"value": "not rated",
+		"remark": "Nou hoor.",
+		"markings": [ "question" ]
+	}],
 	"norm" : [{
 		"excellent" : [ 0, 17, 4 ],
 		"pass" : [ 2, 17 ],
