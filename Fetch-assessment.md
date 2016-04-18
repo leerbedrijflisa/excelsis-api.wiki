@@ -51,6 +51,11 @@ Result:
 		"excellent" : [ 0, 17, 4 ],
 		"pass" : [ 2, 17 ],
 		"fail" : [ 3, 18 ]
+	}],
+	"criteria" : [{
+		"description": "De kandidaat heeft z'n best gedaan.",
+		"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
+		"rating": "pass"
 	}]
  }
 ```
