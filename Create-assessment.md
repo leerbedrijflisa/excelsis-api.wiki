@@ -19,7 +19,7 @@ Field             | Description									| ???		| Allowed values
 `assessed`	  | The date and time when the assessment was taken.				| Optional	| UTC time.
 `observations`    | An array of observations made by the assessor in order of the exam.		| Optional	| An array containing strings with `seen`, `not seen` or `not rated`.
 `norm`            | The minimum requirements to score the specific result.                      | Required      | For `excellent` result : [ maximum fail results, minimum pass results, minimum excellent results ]. For `pass` result : [ maximum fail results, minumum pass/excellent results ]. For `fail` result : [ minimum fail results, maximum pass/excellent results ].
-`criteria`        | The description of the behavior on which the candidate is being judged.     | Required | An object containing the field `description` which describes the criteria, `details` which describes the criteria in further detail and `rating` which contains the value belonging to the criteria.
+`criteria`        | The description of the behavior on which the candidate is being judged.     | Required | An object containing the field `description` which describes the criteria, `details` which describes the criteria in further detail and `rating` which contains the value belonging to the criteria. The possible values for `rating` are `fail`, `pass` and `excellent`.
 
 ### Example
 
