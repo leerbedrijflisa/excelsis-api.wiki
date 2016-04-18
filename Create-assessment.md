@@ -19,6 +19,7 @@ Field             | Description									| ???		| Allowed values
 `assessed`	  | The date and time when the assessment was taken.				| Optional	| UTC time.
 `observations`    | An array of observations made by the assessor in order of the exam.		| Optional	| An array containing strings with `seen`, `not seen` or `not rated`.
 `norm`            | The minimum requirements to score the specific result.                      | Required      | For `excellent` result : [ maximum fail results, minimum pass results, minimum excellent results ]. For `pass` result : [ maximum fail results, minumum pass/excellent results ]. For `fail` result : [ minimum fail results, maximum pass/excellent results ]
+`criteria`        | The description of the behavior on which the candidate is being judged.     | Required | An object containing the field `description`, `details` and `rating`
 
 ### Example
 
@@ -48,10 +49,10 @@ Request:
 		"fail" : [ 3, 18 ]
 	}]
 	"criteria" : [{
-        		"description": "De kandidaat heeft z'n best gedaan.",
-        		"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
-        		"rating": "pass"
-    	}]
+		"description": "De kandidaat heeft z'n best gedaan.",
+		"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
+		"rating": "pass"
+	}]
  }
 ```
 Result:
@@ -75,16 +76,15 @@ Result:
 		"seen",
 		"not rated"
 	],
-	"ratings": [
-		"excellent",
-		"fail",
-        		"pass",
-        		"fail"
-	],
 	"norm" : [{
 		"excellent" : [ 0, 17, 4 ],
 		"pass" : [ 2, 17 ],
 		"fail" : [ 3, 18 ]
+	}]
+	"criteria" : [{
+		"description": "De kandidaat heeft z'n best gedaan.",
+		"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
+		"rating": "pass"
 	}]
  }
 ```
