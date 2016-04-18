@@ -15,8 +15,8 @@ Field 		  | Description
 `assessor`        | A list of all the assessors that where present during the assessment.
 `assessed`	  | The date and time when the assessment was taken.
 `observations`    | An array of observations made by the assessor in order of the exam.
-`ratings` 	  | An array of ratings of the observations.
 `norm`            | The minimum requirements to score the specific result.
+`criteria`	  | The description of the behavior on which the candidate is being judged.
 
 Example
 -------
