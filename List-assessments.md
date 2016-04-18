@@ -6,7 +6,7 @@ Response
 ```JSON
 [
   {
-    "id": "009cd07b-266b-4c7e-b25b-be2f4110f117",
+    "id": "559b31b8-fc45-4f65-848a-6d8c8ad58f33",
     "studentName": "Ramon",
     "studentNumber": "6",
     "crebo": 12345,
@@ -41,10 +41,16 @@ Response
         ]
       }
     ],
-    "criteria": null
+    "criteria": [
+      {
+        "description": "De kandidaat heeft z'n best gedaan.",
+        "details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
+        "rating": "pass"
+      }
+    ]
   },
   {
-    "id": "320d3f1a-4e52-4a08-8c80-99030c44ac95",
+    "id": "6b1f2bb2-d65a-4c2b-a293-923cbcce24ae",
     "studentName": "murv",
     "studentNumber": "5",
     "crebo": 12345,
@@ -79,7 +85,13 @@ Response
         ]
       }
     ],
-    "criteria": null
+    "criteria": [
+      {
+        "description": "De kandidaat heeft z'n best gedaan.",
+        "details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
+        "rating": "pass"
+      }
+    ]
   }
 ]
 ```
