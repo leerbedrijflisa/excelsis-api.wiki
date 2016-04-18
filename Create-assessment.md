@@ -18,8 +18,8 @@ Field             | Description									| ???		| Allowed values
 `assessor`        | A list of all the assessors that where present during the assessment. 	| Optional	| An array containing strings which exist of letters and spaces.
 `assessed`	  | The date and time when the assessment was taken.				| Optional	| UTC time.
 `observations`    | An array of observations made by the assessor in order of the exam.		| Optional	| An array containing strings with `seen`, `not seen` or `not rated`.
-`ratings` | An array of ratings of the observations. | Required | An array containing string `excellent`, `pass` or `fail`.
 `norm`            | The minimum requirements to score the specific result.                      | Required      | For `excellent` result : [ maximum fail results, minimum pass results, minimum excellent results ]. For `pass` result : [ maximum fail results, minumum pass/excellent results ]. For `fail` result : [ minimum fail results, maximum pass/excellent results ]
+
 ### Example
 
 Request:
@@ -47,6 +47,11 @@ Request:
 		"pass" : [ 2, 17 ],
 		"fail" : [ 3, 18 ]
 	}]
+	"criteria" : [{
+        		"description": "De kandidaat heeft z'n best gedaan.",
+        		"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
+        		"rating": "pass"
+    	}]
  }
 ```
 Result:
