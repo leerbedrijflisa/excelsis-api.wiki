@@ -31,8 +31,8 @@ Result:
 [
   {
     "id": "559b31b8-fc45-4f65-848a-6d8c8ad58f33",
-    "studentName": "Ramon",
-    "studentNumber": "6",
+    "studentName": "Ramon Meijers",
+    "studentNumber": "613547852",
     "crebo": 12345,
     "cohort": 2016,
     "examSubject": "Applicatie Ontwikkelaar",
