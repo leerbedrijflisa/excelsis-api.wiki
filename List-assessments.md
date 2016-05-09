@@ -75,12 +75,14 @@ Result:
   },
   {
     "id": "6b1f2bb2-d65a-4c2b-a293-923cbcce24ae",
-    "studentName": "murv",
-    "studentNumber": "5",
+    "student": {
+        name": "murv",
+        number": "5"
+    }
     "crebo": 12345,
     "cohort": 2016,
-    "examSubject": "Applicatie Ontwikkelaar",
-    "examName": "Developing an application",
+    "subject": "Applicatie Ontwikkelaar",
+    "exam": "Developing an application",
     "assessors": [
       "Meneer Ronkes",
       "Meneer Snoek"
