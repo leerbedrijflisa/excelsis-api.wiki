@@ -77,7 +77,7 @@ Result:
     "id": "6b1f2bb2-d65a-4c2b-a293-923cbcce24ae",
     "student": {
         "name": "Roald Teunissen",
-        number": "598567865"
+        "number": "598567865"
     }
     "crebo": 12345,
     "cohort": 2016,
