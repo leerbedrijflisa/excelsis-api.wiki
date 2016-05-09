@@ -5,18 +5,24 @@ Response
 --------
 Field 		  | Description
 ------------------|--------------------------------
-`id`			  | The assessment id
-`studentName`     | The number of the student where the assessment belongs to.
-`studentNumber`   | The number of the student where the assessment belongs to.
+`id`              | The assessment id
+`student`         | The student where the assessment belongs to.
 `crebo`           | The unique number assigned to the course the exam belongs to.
 `cohort`          | The year the students that need to take exam started their course.
-`examSubject`  	  | The name of the subject of the exam.
-`examName`	  | The name of the exam.
+`subject`  	  | The name of the subject of the exam.
+`exam`	          | The name of the exam.
 `assessor`        | A list of all the assessors that where present during the assessment.
 `assessed`	  | The date and time when the assessment was taken.
 `observations`    | An array of observations made by the assessor in order of the exam.
 `norm`            | The minimum requirements to score the specific result.
 `criteria`	  | The description of the behavior on which the candidate is being judged.
+
+Student
+-------
+Field              | Description
+-------------------|------------
+`student.name`     | The number of the student where the assessment belongs to.
+`student.number`   | The number of the student where the assessment belongs to.
 
 Example
 -------
