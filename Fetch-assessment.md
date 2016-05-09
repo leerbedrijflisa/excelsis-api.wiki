@@ -19,6 +19,8 @@ Field 		  | Description
 
 Student
 -------
+Field              | Description
+-------------------|---------------------------
 `student.name`     | The number of the student.
 `student.number`   | The number of the student.
 
