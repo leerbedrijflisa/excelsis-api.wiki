@@ -35,8 +35,8 @@ Result:
     "studentNumber": "613547852",
     "crebo": 12345,
     "cohort": 2016,
-    "examSubject": "Applicatie Ontwikkelaar",
-    "examName": "Developing an application",
+    "subject": "Applicatie Ontwikkelaar",
+    "exam": "Developing an application",
     "assessors": [
       "Henk",
       "Meep"
@@ -76,7 +76,7 @@ Result:
   {
     "id": "6b1f2bb2-d65a-4c2b-a293-923cbcce24ae",
     "student": {
-        name": "Roald Teunissen",
+        "name": "Roald Teunissen",
         number": "598567865"
     }
     "crebo": 12345,
