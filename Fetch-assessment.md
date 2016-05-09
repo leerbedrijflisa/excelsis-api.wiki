@@ -30,12 +30,14 @@ Result:
 ```
  {
 	"id": "e2b0dc49-95e8-4a4e-ab00-8e73ba6e6a05",
-	"studentName": "Wilco Bakker",
-	"studentNumber": "99027394",
+	"student": {
+		"name": "Wilco Bakker",
+		"number": "99027394"
+	},
 	"crebo": 12345,
 	"cohort": 2016,
-	"examSubject": "Applicatie Ontwikkelaar",
-	"examName": "Developing an application",
+	"subject": "Applicatie Ontwikkelaar",
+	"exam": "Developing an application",
 	"assessors": [
 		"Meneer Ronkes",
 		"Meneer Snoek"
