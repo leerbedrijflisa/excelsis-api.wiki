@@ -7,31 +7,39 @@ Request
 
 ### Data fields
 
-Field             | Description									| ???		| Allowed values
-------------------|-----------------------------------------------------------------------------|---------------|-------------------------------------------------------------------
-`studentName`     | The name of the student where the assessment belongs to.			| Optional	| Letters and spaces.
-`studentNumber`   | The number of the student where the assessment belongs to.			| Optional	| An eight digit number.
-`crebo`           | The unique number assigned to the course the exam belongs to.		| Optional	| A five digit number.
-`cohort`          | The year the students that need to take exam started their course.		| Optional	| A year between 1900 and 2099.
-`examSubject`  	  | The name of the subject of the exam.					| Required	| Text.
-`examName`	  | The name of the exam.							| Required	| Text.
-`assessor`        | A list of all the assessors that where present during the assessment. 	| Optional	| An array containing strings which exist of letters and spaces.
-`assessed`	  | The date and time when the assessment was taken.				| Optional	| UTC time.
-`observations`    | An array of observations made by the assessor in order of the exam.		| Optional	| An array containing objects which consist of the field `value` which contains the value belonging to the observation, the field `remark` which contains an optional note belonging to that observation and the field `markings` which is an array containing strings that represent the description of the associated criterion. The possible values for `value` are `seen`, `not seen` and `not rated`.
+Field             | Description                                                                 | ???           | Allowed values
+------------------|-----------------------------------------------------------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+`student.name`    | The student where the assessment belongs to.                                | Optional      | Letters and spaces.
+`crebo`           | The unique number assigned to the course the exam belongs to.		        | Optional      | A five digit number.
+`cohort`          | The year the students that need to take exam started their course.		    | Optional      | A year between 1900 and 2099.
+`subject`  	      | The name of the subject of the exam.					                    | Required      | Text.
+`exam`	          | The name of the exam.							                            | Required      | Text.
+`assessor`        | A list of all the assessors that where present during the assessment. 	    | Optional      | An array containing strings which exist of letters and spaces.
+`assessed`	      | The date and time when the assessment was taken.				            | Optional      | UTC time.
+`observations`    | An array of observations made by the assessor in order of the exam.		    | Optional      | An array containing objects which consist of the field `value` which contains the value belonging to the observation, the field `remark` which contains an optional note belonging to that observation and the field `markings` which is an array containing strings that represent the description of the associated criterion. The possible values for `value` are `seen`, `not seen` and `not rated`.
 `norm`            | The minimum requirements to score the specific result.                      | Required      | For `excellent` result : [ maximum fail results, minimum pass results, minimum excellent results ]. For `pass` result : [ maximum fail results, minumum pass/excellent results ]. For `fail` result : [ minimum fail results, maximum pass/excellent results ].
-`criteria`        | The description of the behavior on which the candidate is being judged.     | Required | An array containting objects with the fields `description` which describes the criteria, `details` which describes the criteria in further detail and `rating` which contains the value belonging to the criteria. The possible values for `rating` are `fail`, `pass` and `excellent`.
+`criteria`        | The description of the behavior on which the candidate is being judged.     | Required      | An array containting objects with the fields `description` which describes the criteria, `details` which describes the criteria in further detail and `rating` which contains the value belonging to the criteria. The possible values for `rating` are `fail`, `pass` and `excellent`.
+
+### Student
+
+Field              | Description                  | ???           | Allowed values
+-------------------|------------------------------|---------------|------------------------
+`student.name`     | The name of the student.     | Optional      | Letters and spaces.
+`student.number`   | The number of the student.   | Optional      | An eight digit number.
 
 ### Example
 
 Request:
 ```
  {
-	"studentName": "Wilco Bakker",
-	"studentNumber": "99027394",
+	"student": {
+		name: "Wilco Bakker",
+		Number: 99027394
+	},
 	"crebo": 12345,
 	"cohort": 2016,
-	"examSubject": "Applicatie Ontwikkelaar",
-	"examName": "Developing an application",
+	"subject": "Applicatie Ontwikkelaar",
+	"exam": "Developing an application",
 	"assessors": [
 			"Meneer Ronkes",
 			"Meneer Snoek"
@@ -58,12 +66,14 @@ Result:
 ```
  {
 	"id": "e2b0dc49-95e8-4a4e-ab00-8e73ba6e6a05",
-	"studentName": "Wilco Bakker",
-	"studentNumber": "99027394",
+	"student": {
+		name: "Wilco Bakker",
+		Number: 99027394
+	},
 	"crebo": 12345,
 	"cohort": 2016,
-	"examSubject": "Applicatie Ontwikkelaar",
-	"examName": "Developing an application",
+	"subject": "Applicatie Ontwikkelaar",
+	"exam": "Developing an application",
 	"assessors": [
 		"Meneer Ronkes",
 		"Meneer Snoek"
