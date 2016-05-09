@@ -21,8 +21,8 @@ Student
 -------
 Field              | Description
 -------------------|------------
-`student.name`     | The name of the student
-`student.number`   | The number of the student
+`student.name`     | The name of the student.
+`student.number`   | The number of the student.
 
 Example
 -------
