@@ -5,9 +5,8 @@ Reponse
 
 Field 		  | Description
 ------------------|--------------------------------
-`id`			  | The assessment id
-`studentName`     | The number of the student where the assessment belongs to.
-`studentNumber`   | The number of the student where the assessment belongs to.
+`id`	          | The assessment id
+`student`         | The student where the assessment belongs to.
 `crebo`           | The unique number assigned to the course the exam belongs to.
 `cohort`          | The year the students that need to take exam started their course.
 `examSubject`  	  | The name of the subject of the exam.
@@ -17,6 +16,11 @@ Field 		  | Description
 `observations`    | An array of observations made by the assessor in order of the exam.
 `norm`            | The minimum requirements to score the specific result.
 `criteria`	  | The description of the behavior on which the candidate is being judged.
+
+Student
+-------
+`student.name`     | The number of the student.
+`student.number`   | The number of the student.
 
 Example
 -------
