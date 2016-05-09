@@ -9,7 +9,7 @@ Request
 
 Field             | Description                                                                 | ???           | Allowed values
 ------------------|-----------------------------------------------------------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-`student.name`    | The student where the assessment belongs to.                                | Optional      | Letters and spaces.
+`student`         | The student where the assessment belongs to.                                | Optional      | Letters and spaces.
 `crebo`           | The unique number assigned to the course the exam belongs to.		        | Optional      | A five digit number.
 `cohort`          | The year the students that need to take exam started their course.		    | Optional      | A year between 1900 and 2099.
 `subject`  	      | The name of the subject of the exam.					                    | Required      | Text.
