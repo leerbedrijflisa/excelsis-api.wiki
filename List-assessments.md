@@ -21,8 +21,8 @@ Student
 -------
 Field              | Description
 -------------------|------------
-`student.name`     | The number of the student where the assessment belongs to.
-`student.number`   | The number of the student where the assessment belongs to.
+`student.name`     | The number of the student
+`student.number`   | The number of the student
 
 Example
 -------
