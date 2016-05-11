@@ -60,7 +60,7 @@ Result:
             	"lastName": "Snoek",
             	"userName": "snp",
             	"teacherCode": "snp"
-        }],,
+        }],
     "assessed": "2016-3-29T09:05:00Z",
     "observations": [
       "seen",
