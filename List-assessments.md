@@ -53,7 +53,7 @@ Result:
 		"firstName": "Joost",
         	"lastName": "Ronkes Agerbeek",
         	"userName": "raj",
-        		"teacherCode": "raj"
+        	"teacherCode": "raj"
         },
         {
 		"firstName": "Peter",
