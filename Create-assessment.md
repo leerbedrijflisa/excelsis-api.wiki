@@ -28,7 +28,7 @@ Field              | Description                  | ???           | Allowed valu
 `student.number`   | The number of the student.   | Optional      | An eight digit number.
 
 ###Assessor
---------
+
 Field			| Description			   | ???	| Allowed Values
 ------------------------|----------------------------------|------------|-----------------------------
 `assessor.firstName`	| The first name of the assessor.  | Required	| Letters and spaces.
