@@ -27,6 +27,15 @@ Field              | Description                  | ???           | Allowed valu
 `student.name`     | The name of the student.     | Optional      | Letters and spaces.
 `student.number`   | The number of the student.   | Optional      | An eight digit number.
 
+###Assessor
+--------
+Field			| Description			   | ???	| Allowed Values
+------------------------|----------------------------------|------------|-----------------------------
+`assessor.firstName`	| The first name of the assessor.  | Required	| Letters and spaces.
+`assessor.lastName`	| The last name of the assessor.   | Required	| Letters and spaces.
+`assessor.userName`	| The username of the assessor.	   | Required	| letters, spaces and numbers.
+`assessor.teacherCode`	| The teacher code of the assessor.| Required	| letters
+
 ### Example
 
 Request:
@@ -40,10 +49,18 @@ Request:
 	"cohort": 2016,
 	"subject": "Applicatie Ontwikkelaar",
 	"exam": "Developing an application",
-	"assessors": [
-			"Meneer Ronkes",
-			"Meneer Snoek"
-	],
+	"assessors": [{
+		"firstName": "Joost",
+        	"lastName": "Ronkes Agerbeek",
+        	"userName": "raj",
+        	"teacherCode": "raj"
+        },
+        {
+		"firstName": "Peter",
+            	"lastName": "Snoek",
+            	"userName": "snp",
+            	"teacherCode": "snp"
+        }],
 	"assessed": "2016-3-29T09:02:00Z",
 	"observations": [{
 		"value": "not rated",
@@ -74,10 +91,18 @@ Result:
 	"cohort": 2016,
 	"subject": "Applicatie Ontwikkelaar",
 	"exam": "Developing an application",
-	"assessors": [
-		"Meneer Ronkes",
-		"Meneer Snoek"
-	],
+	"assessors": [{
+		"firstName": "Joost",
+        	"lastName": "Ronkes Agerbeek",
+        	"userName": "raj",
+        	"teacherCode": "raj"
+        },
+        {
+		"firstName": "Peter",
+            	"lastName": "Snoek",
+            	"userName": "snp",
+            	"teacherCode": "snp"
+        }],
 	"assessed": "2016-3-29T09:02:00Z",
 	"observations": [{
 		"value": "not rated",
