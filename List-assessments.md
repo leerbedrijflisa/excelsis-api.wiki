@@ -24,6 +24,16 @@ Field              | Description
 `student.name`     | The name of the student.
 `student.number`   | The number of the student.
 
+Assessor
+--------
+Field			| Description
+------------------------|------------
+`assessor.firstName`	| The first name of the assessor.
+`assessor.lastName`	| The last name of the assessor.
+`assessor.userName`	| The username of the assessor.
+`assessor.teacherCode`	| The teacher code of the assessor.
+
+
 Example
 -------
 Result:
