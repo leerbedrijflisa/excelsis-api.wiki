@@ -20,10 +20,23 @@ Field             | Description									                                | Allowe
 
 Subfields cannot be changed and so the masterparent of this subfield must be completely overwritten.
 
+Student
+-------
+
 Field             | Description                                 | Allowed       | Allowed values
 ------------------|---------------------------------------------|---------------|-------------------------
 `student.name`    | The number of the student. 			        | Yes	        | Letters and spaces.
 `student.number`  | The number of the student. 			        | Yes	        | An eight digit number.
+
+
+Assessor
+--------
+Field			| Description
+------------------------|------------
+`assessor.firstName`	| The first name of the assessor.
+`assessor.lastName`	| The last name of the assessor.
+`assessor.userName`	| The username of the assessor.
+`assessor.teacherCode`	| The teacher code of the assessor.
 
 Example
 -------
