@@ -47,10 +47,18 @@ Result:
 	"cohort": 2016,
 	"subject": "Applicatie Ontwikkelaar",
 	"exam": "Developing an application",
-	"assessors": [
-		"Meneer Ronkes",
-		"Meneer Snoek"
-	],
+	"assessors": [{
+		"firstName": "Joost",
+        	"lastName": "Ronkes Agerbeek",
+        	"userName": "raj",
+        		"teacherCode": "raj"
+        	},
+        	{
+		"firstName": "Peter",
+            	"lastName": "Snoek",
+            	"userName": "snp",
+            	"teacherCode": "snp"
+        }],
 	"assessed": "2016-3-29T09:02:00Z",
 	"observations": [{
 		"value": "not rated",
