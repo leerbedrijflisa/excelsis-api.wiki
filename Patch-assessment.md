@@ -12,7 +12,7 @@ Field             | Description									                                | Allowe
 `cohort`          | The year the students that need to take exam started their course.		    | Yes	        | A year between 1900 and 2099.
 `subject`  	      | The name of the subject of the exam.					                    | Yes	        | Text.
 `exam`	          | The name of the exam.							                            | Yes	        | Text.
-`assessor`        | A list of all the assessors that where present during the assessment. 	    | Yes           | An array containing strings which exist of letters and spaces.
+`assessor`        | A list of all the assessors that where present during the assessment. 	    | Yes           | An array containing assessor objects
 `assessed`	      | The date and time when the assessment was taken.                            | Yes           | UTC time.
 `observations`    | An array of observations made by the assessor in order of the exam.         | Yes           | An array containing strings with `seen`, `not seen` or `not rated`.
 `ratings`         | An array of ratings of the observations in oder of the exam.                | No            | An array containing string with `excellent`, `pass` or `fail`.
