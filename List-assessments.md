@@ -37,7 +37,7 @@ Field                       | Description
 ----------------------------|--------------------------------------
 `observations.value`        | The value of the observation.
 `observations.remark`       | The remark of the observation.
-`observations.description`  | The description of the observation.
+`observations.markings`     | The markings of the observation.
 `observations.criteria`     | The criteria of the observation.
 
 ### Criteria
@@ -77,10 +77,17 @@ Result:
         }],
     "assessed": "2016-3-29T09:05:00Z",
     "observations": [
-      "seen",
-      "not seen",
-      "seen",
-      "not rated"
+	{
+		"value": "notSeen",
+		"remark": "The student was being too vague",
+		"markings": [ "question" ],
+		"criteria": {
+			"description": "The student can clearly explain....",
+			"details": ".....",
+			"rating": "pass",
+			"category": "Iteratielog"
+		}
+	}
     ],
     "norm": [
       {
@@ -99,13 +106,6 @@ Result:
         ]
       }
     ],
-    "criteria": [
-      {
-        "description": "De kandidaat heeft z'n best gedaan.",
-        "details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
-        "rating": "pass"
-      }
-    ]
   },
   {
     "id": "6b1f2bb2-d65a-4c2b-a293-923cbcce24ae",
@@ -123,10 +123,17 @@ Result:
     ],
     "assessed": "2016-3-29T09:02:00Z",
     "observations": [
-      "seen",
-      "not seen",
-      "seen",
-      "not rated"
+	{
+		"value": "seen",
+		"remark": "The student has been very clear.",
+		"markings": [ "question" ],
+		"criteria": {
+			"description": "The student must clearly explain...",
+			"details": "...",
+			"rating": "pass",
+			"category": "Iteratielog"
+		}
+	}
     ],
     "norm": [
       {
@@ -145,13 +152,6 @@ Result:
         ]
       }
     ],
-    "criteria": [
-      {
-        "description": "De kandidaat heeft z'n best gedaan.",
-        "details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
-        "rating": "pass"
-      }
-    ]
   }
 ]
 ```
