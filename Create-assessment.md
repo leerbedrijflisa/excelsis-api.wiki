@@ -41,7 +41,7 @@ Field                       | Description                          | ???        
 ----------------------------|--------------------------------------|------------|-------------------------------
 `observations.value`        | The value of the observation.        | Optional   | "notRated", "notSeen", "seen".
 `observations.remark`       | The remark of the observation.       | Optional   | String.
-`observations.description`  | The description of the observation.  | Optional   | String.
+`observations.markings`     | The markings of the observation.     | Optional   | Array of strings.
 `observations.criteria`     | The criteria of the observation.     | Required   | Criteria object. 
 
 ### Criteria
@@ -82,17 +82,18 @@ Request:
 	"observations": [{
 		"value": "not rated",
 		"remark": "Nou hoor.",
-		"markings": [ "question" ]
+		"markings": [ "question" ],
+		"criteria" : {
+			"description": "De kandidaat heeft z'n best gedaan.",
+			"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
+			"rating": "pass",
+			"category": "Iteratielog"
+		}
 	}],
 	"norm" : [{
 		"excellent" : [ 0, 17, 4 ],
 		"pass" : [ 2, 17 ],
 		"fail" : [ 3, 18 ]
-	}],
-	"criteria" : [{
-		"description": "De kandidaat heeft z'n best gedaan.",
-		"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
-		"rating": "pass"
 	}]
  }
 ```
@@ -121,26 +122,21 @@ Result:
             	"teacherCode": "snp"
         }],
 	"assessed": "2016-3-29T09:02:00Z",
-	"observations": "observations": [{
-        	"value": "notRated",
-        	"remark": "Hij heeft zn best gedaan!",
-        	"markings": [ "Code" ],
-        	"criteria": {
-        		"description":  "De kandidaat moet comments hebben toegevoegd als het onduidelijke code is",
-        		"details": "Niet toekennen als de kandidaat geen comments bij onduidelijke code geschreven heeft.",
-        		"rating": "Pass",
-        		"category": "Code review"
-        	}
+	"observations": [{
+		"value": "not rated",
+		"remark": "Nou hoor.",
+		"markings": [ "question" ],
+		"criteria" : {
+			"description": "De kandidaat heeft z'n best gedaan.",
+			"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
+			"rating": "pass",
+			"category": "Iteratielog"
+		}
 	}],
 	"norm" : [{
 		"excellent" : [ 0, 17, 4 ],
 		"pass" : [ 2, 17 ],
 		"fail" : [ 3, 18 ]
-	}],
-	"criteria" : [{
-		"description": "De kandidaat heeft z'n best gedaan.",
-		"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
-		"rating": "pass"
 	}]
  }
 ```
