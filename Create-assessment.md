@@ -47,7 +47,7 @@ Field                       | Description                          | ???        
 ### Criteria
 
 Field                       | Description                              | ???        | Allowed values
-----------------------------|------------------------------------------|------------|----------------------------------
+----------------------------|------------------------------------------|------------|-------------------------------
 `criteria.description`      | The description of the criteria.         | Required   | String.
 `criteria.details`          | The details of the criteria.             | Required   | String.
 `criteria.rating`           | The associated rating to the criteria.   | Required   | "fail", "pass", "excellent".
