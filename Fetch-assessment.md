@@ -72,7 +72,7 @@ Result:
 	"observations": [{
       		"value": "notRated",
       		"remark": "Hij heeft zn best gedaan!",
-      		 "markings": [ "Code" ],
+      		"markings": [ "Code" ],
       		"criteria": {
         		"description": "De kandidaat moet comments hebben toegevoegd als het onduidelijke code is",
         		"details": "Niet toekennen als de kandidaat geen comments bij onduidelijke code geschreven heeft.",
