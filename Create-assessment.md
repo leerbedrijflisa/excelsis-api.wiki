@@ -18,7 +18,6 @@ Field             | Description                                                 
 `assessed`	      | The date and time when the assessment was taken.				            | Optional      | UTC time.
 `observations`    | An array of observations made by the assessor in order of the exam.		    | Optional      | An array containing objects which consist of the field `value` which contains the value belonging to the observation, the field `remark` which contains an optional note belonging to that observation and the field `markings` which is an array containing strings that represent the description of the associated criterion. The possible values for `value` are `seen`, `not seen` and `not rated`.
 `norm`            | The minimum requirements to score the specific result.                      | Required      | For `excellent` result : [ maximum fail results, minimum pass results, minimum excellent results ]. For `pass` result : [ maximum fail results, minumum pass/excellent results ]. For `fail` result : [ minimum fail results, maximum pass/excellent results ].
-`criteria`        | The description of the behavior on which the candidate is being judged.     | Required      | An array containting objects with the fields `description` which describes the criteria, `details` which describes the criteria in further detail and `rating` which contains the value belonging to the criteria. The possible values for `rating` are `fail`, `pass` and `excellent`.
 
 ### Student
 
@@ -27,14 +26,32 @@ Field              | Description                  | ???           | Allowed valu
 `student.name`     | The name of the student.     | Optional      | Letters and spaces.
 `student.number`   | The number of the student.   | Optional      | An eight digit number.
 
-###Assessor
+### Assessor
 
-Field			| Description			   | ???	| Allowed Values
+Field			| Description			   | ???	| Allowed values
 ------------------------|----------------------------------|------------|-----------------------------
 `assessor.firstName`	| The first name of the assessor.  | Required	| Letters and spaces.
 `assessor.lastName`	| The last name of the assessor.   | Required	| Letters and spaces.
-`assessor.userName`	| The username of the assessor.	   | Required	| letters, spaces and numbers.
-`assessor.teacherCode`	| The teacher code of the assessor.| Required	| letters
+`assessor.userName`	| The username of the assessor.	   | Required	| Letters, spaces and numbers.
+`assessor.teacherCode`	| The teacher code of the assessor.| Required	| Letters.
+
+### Observation
+
+Field                       | Description                          | ???        | Allowed values
+----------------------------|--------------------------------------|------------|-------------------------------
+`observations.value`        | The value of the observation.        | Optional   | "notRated", "notSeen", "seen".
+`observations.remark`       | The remark of the observation.       | Optional   | String.
+`observations.description`  | The description of the observation.  | Optional   | String.
+`observations.criteria`     | The criteria of the observation.     | Required   | Criteria object. 
+
+### Criteria
+
+Field                       | Description                              | ???        | Allowed values
+----------------------------|------------------------------------------|------------|-------------------------------
+`criteria.description`      | The description of the criteria.         | Required   | String.
+`criteria.details`          | The details of the criteria.             | Required   | String.
+`criteria.rating`           | The associated rating to the criteria.   | Required   | "fail", "pass", "excellent".
+`criteria.category`         | The associated category of the criteria. | Required   | String.
 
 ### Example
 
