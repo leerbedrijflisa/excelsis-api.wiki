@@ -15,7 +15,6 @@ Field 		  | Description
 `assessed`	  | The date and time when the assessment was taken.
 `observations`    | An array of observations made by the assessor in order of the exam.
 `norm`            | The minimum requirements to score the specific result.
-`criteria`	  | The description of the behavior on which the candidate is being judged.
 
 Student
 -------
