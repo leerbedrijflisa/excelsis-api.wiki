@@ -33,6 +33,16 @@ Field			| Description
 `assessor.userName`	| The username of the assessor.
 `assessor.teacherCode`	| The teacher code of the assessor.
 
+
+Criteria
+--------
+
+Field                       | Description                              | ???        | Allowed values
+----------------------------|------------------------------------------|------------|-------------------------------
+`criteria.description`      | The description of the criteria.         | Required   | String.
+`criteria.details`          | The details of the criteria.             | Required   | String.
+`criteria.rating`           | The associated rating to the criteria.   | Required   | "fail", "pass", "excellent".
+`criteria.category`         | The associated category of the criteria. | Required   | String.
 Example
 -------
 Result:
