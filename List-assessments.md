@@ -15,8 +15,6 @@ Field 		  | Description
 `assessed`	  | The date and time when the assessment was taken.
 `observations`    | An array of observations made by the assessor in order of the exam.
 `norm`            | The minimum requirements to score the specific result.
-`criteria`	  | The description of the behavior on which the candidate is being judged.
-
 Student
 -------
 Field              | Description
@@ -33,7 +31,23 @@ Field			| Description
 `assessor.userName`	| The username of the assessor.
 `assessor.teacherCode`	| The teacher code of the assessor.
 
+### Observation
 
+Field                       | Description
+----------------------------|--------------------------------------
+`observations.value`        | The value of the observation.
+`observations.remark`       | The remark of the observation.
+`observations.description`  | The description of the observation.
+`observations.criteria`     | The criteria of the observation.
+
+### Criteria
+
+Field                       | Description
+----------------------------|-------------------------------------------
+`criteria.description`      | The description of the criteria.
+`criteria.details`          | The details of the criteria.
+`criteria.rating`           | The associated rating to the criteria.
+`criteria.category`         | The associated category of the criteria.
 Example
 -------
 Result:
