@@ -60,9 +60,9 @@ Result:
 		"firstName": "Joost",
         	"lastName": "Ronkes Agerbeek",
         	"userName": "raj",
-        		"teacherCode": "raj"
-        	},
-        	{
+        	"teacherCode": "raj"
+        },
+        {
 		"firstName": "Peter",
             	"lastName": "Snoek",
             	"userName": "snp",
@@ -70,19 +70,20 @@ Result:
         }],
 	"assessed": "2016-3-29T09:02:00Z",
 	"observations": [{
-		"value": "not rated",
-		"remark": "Nou hoor.",
-		"markings": [ "question" ]
+      		"value": "notRated",
+      		"remark": "Hij heeft zn best gedaan!",
+      		 "markings": [ "Code" ],
+      		"criteria": {
+        		"description": "De kandidaat moet comments hebben toegevoegd als het onduidelijke code is",
+        		"details": "Niet toekennen als de kandidaat geen comments bij onduidelijke code geschreven heeft.",
+        		"rating": "Pass",
+        		"category": "Code review"
+		}
 	}],
 	"norm" : [{
 		"excellent" : [ 0, 17, 4 ],
 		"pass" : [ 2, 17 ],
 		"fail" : [ 3, 18 ]
-	}],
-	"criteria" : [{
-		"description": "De kandidaat heeft z'n best gedaan.",
-		"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
-		"rating": "pass"
 	}]
  }
 ```
