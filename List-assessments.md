@@ -38,7 +38,7 @@ Field                       | Description
 `observations.value`        | The value of the observation.
 `observations.remark`       | The remark of the observation.
 `observations.markings`     | The markings of the observation.
-`observations.criteria`     | The criteria of the observation.
+`observations.criterion`     | The criterion of the observation.
 
 ### Criterion
 
@@ -127,7 +127,7 @@ Result:
 		"value": "seen",
 		"remark": "The student has been very clear.",
 		"markings": [ "question" ],
-		"criteria": {
+		"criterion": {
 			"description": "The student must clearly explain...",
 			"details": "...",
 			"rating": "pass",
