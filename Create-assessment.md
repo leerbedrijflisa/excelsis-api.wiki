@@ -42,16 +42,16 @@ Field                       | Description                          | ???        
 `observations.value`        | The value of the observation.        | Optional   | "notRated", "notSeen", "seen".
 `observations.remark`       | The remark of the observation.       | Optional   | String.
 `observations.markings`     | The markings of the observation.     | Optional   | Array of strings.
-`observations.criteria`     | The criteria of the observation.     | Required   | Criteria object. 
+`observations.criterion`     | The criterion of the observation.     | Required   | Criterion object. 
 
-### Criteria
+### Criterion
 
 Field                       | Description                              | ???        | Allowed values
 ----------------------------|------------------------------------------|------------|-------------------------------
-`criteria.description`      | The description of the criteria.         | Required   | String.
-`criteria.details`          | The details of the criteria.             | Required   | String.
-`criteria.rating`           | The associated rating to the criteria.   | Required   | "fail", "pass", "excellent".
-`criteria.category`         | The associated category of the criteria. | Required   | String.
+`criterion.description`      | The description of the criterion.         | Required   | String.
+`criterion.details`          | The details of the criterion.             | Required   | String.
+`criterion.rating`           | The associated rating to the criterion.   | Required   | "fail", "pass", "excellent".
+`criterion.category`         | The associated category of the criterion. | Required   | String.
 
 ### Example
 
@@ -83,7 +83,7 @@ Request:
 		"value": "not rated",
 		"remark": "Nou hoor.",
 		"markings": [ "question" ],
-		"criteria" : {
+		"criterion" : {
 			"description": "De kandidaat heeft z'n best gedaan.",
 			"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
 			"rating": "pass",
@@ -126,7 +126,7 @@ Result:
 		"value": "not rated",
 		"remark": "Nou hoor.",
 		"markings": [ "question" ],
-		"criteria" : {
+		"criterion" : {
 			"description": "De kandidaat heeft z'n best gedaan.",
 			"details": "Niet toekennen als de kandidaat z'n best niet heeft gedaan!",
 			"rating": "pass",
