@@ -33,15 +33,15 @@ Field			| Description
 `assessor.teacherCode`	| The teacher code of the assessor.
 
 
-Criteria
+Criterion
 --------
 
 Field                       | Description                              | ???        | Allowed values
 ----------------------------|------------------------------------------|------------|-------------------------------
-`criteria.description`      | The description of the criteria.         | Required   | String.
-`criteria.details`          | The details of the criteria.             | Required   | String.
-`criteria.rating`           | The associated rating to the criteria.   | Required   | "fail", "pass", "excellent".
-`criteria.category`         | The associated category of the criteria. | Required   | String.
+`criterion.description`      | The description of the criterion.         | Required   | String.
+`criterion.details`          | The details of the criterion.             | Required   | String.
+`criterion.rating`           | The associated rating to the criterion.   | Required   | "fail", "pass", "excellent".
+`criterion.category`         | The associated category of the criterion. | Required   | String.
 Example
 -------
 Result:
@@ -73,7 +73,7 @@ Result:
       		"value": "notRated",
       		"remark": "Hij heeft zn best gedaan!",
       		"markings": [ "Code" ],
-      		"criteria": {
+      		"criterion": {
         		"description": "De kandidaat moet comments hebben toegevoegd als het onduidelijke code is",
         		"details": "Niet toekennen als de kandidaat geen comments bij onduidelijke code geschreven heeft.",
         		"rating": "Pass",
