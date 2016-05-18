@@ -6,3 +6,6 @@
   * [`POST`](Create assessment)
   * [`PATCH`](Patch assessment)
   * [`DELETE`](Delete assessment)
+
+* Assessors
+  * [`GET` All](List assessors)
