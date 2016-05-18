@@ -40,14 +40,14 @@ Field                       | Description
 `observations.markings`     | The markings of the observation.
 `observations.criteria`     | The criteria of the observation.
 
-### Criteria
+### Criterion
 
 Field                       | Description
 ----------------------------|-------------------------------------------
-`criteria.description`      | The description of the criteria.
-`criteria.details`          | The details of the criteria.
-`criteria.rating`           | The associated rating to the criteria.
-`criteria.category`         | The associated category of the criteria.
+`criterion.description`      | The description of the criterion.
+`criterion.details`          | The details of the criterion.
+`criterion.rating`           | The associated rating to the criterion.
+`criterion.category`         | The associated category of the criterion.
 Example
 -------
 Result:
@@ -81,7 +81,7 @@ Result:
 		"value": "notSeen",
 		"remark": "The student was being too vague",
 		"markings": [ "question" ],
-		"criteria": {
+		"criterion": {
 			"description": "The student can clearly explain....",
 			"details": ".....",
 			"rating": "pass",
