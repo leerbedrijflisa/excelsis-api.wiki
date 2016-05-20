@@ -9,3 +9,5 @@
 
 * Assessors
   * [`GET` All](List assessors)
+
+* Authorization
