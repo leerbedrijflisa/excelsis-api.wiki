@@ -11,3 +11,4 @@
   * [`GET` All](List assessors)
 
 * Authorization
+  * [`POST`](Post Token)
