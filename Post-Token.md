@@ -9,25 +9,23 @@ Field      | Description				  | ???	     | Allowed values
 ###Example
 ```JSON
 {
-    "userName": "Bill"
+    "userName": "Ramon"
 }
 ```
 
 Response
 --------
-Field     	   | Description											   | ???	  | Allowed values
----------------|-----------------------------------------------------------|----------|---------------
-`user` 		   | The username to log in with                               | Required | text
-`token` 	   | The JWT. [More information](http://jwt.io/introduction/). | Required | text
-`tokenExpires` | The username to log in with                               | Required | text
+Field		| Description
+----------------|------------
+`user` 		| The username that is logged in.
+`token`		| The authorization token.
+`tokenExpires`	| The time when the token expires.
 
 ###Example
 ```JSON
 {
-  "user": "bill",
-  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6bnVsbH0.
-            eyJ1bmlxdWVfbmFtZSI6WyJiaWxsIiwiQmlsbCBHYXRlcyJdLCJpc3MiOiJCcmVha3BvaW50IiwiYXVkIjoiQnJlYWtwb2ludCIsImV4cCI6MTQ0OTQ4NDg1N30.
-            eI2Jm5BXKqahjMCTo3hzu2KLFN6JTgAfVDdJelWDdiZE783DRr22fu-z3C37fYxuWfuonl71Dn_7KaYIoujwMsE1xUs34AZTngk08PtgrCiHgXVIi2X9zUmxXPqaYEz7TiQNWpv-ncUal9lukCqH2g94ac7ZmORlQfkDzqVT6fs7lPZPjrVf_yrD-y4e0SmyBrwP5wB8kfMwMzKZjJX0vH8_ZBiga3Pwzxdt6jg_9_ZgO0czSgcFSP15nqTKA2tGyjeDpbXjVH995MVnEg3ZNKZ33NcpgeiyhUx8l-h4FBXB9LvniJrXAkIWEHwLnAN6FvzqYZ0UE4nDMG_YzZNycw",
-  "tokenExpires": "2015-12-07T10:40:57.7744369Z"
+  "user": "John",
+  "token": "eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNyc2Etc2hhMjU2IiwidHlwIjoiSldUIn0.eyJuYmYiOjE0NjM3MzQ5MzQsImV4cCI6MTQ2Mzc0MjEzNCwiaWF0IjoxNDYzNzM0OTM0LCJ1bmlxdWVfbmFtZSI6WyJKb2huIiwiSm9obiJdLCJpc3MiOiJFeGNlbHNpcyIsImF1ZCI6IkV4Y2Vsc2lzIn0.C2UENqFBmHhv_0QjA7bHagQP8ubnMmhZCSX6sAcNkLGTaoYKY44UpJ5HEydyEqfZcb1wLIjQhzt-R5ERu2Glo8iz9txM2h-t8z73t8nN994_orzk2cBmHacWjv5XpFYQHSGJEbwe4ib-kLc2R_LFKmr61lRIwdIQzNMm_zMARJjifEg2WFu2N0xUDDLULJRsYRI8mE2lh6NDkMRMJ2NzvcEFoe1YEOIai8z3bzh-rVzLYKkquNVBxdW7SdEubI3YpsXhc0vIlUJHo7W76D6PZbul8no_7E830qX78fk63dsBSXVfZOXcn7-4iXAFQtaS6E-45CPgiJV6KzqEJ4LOxw",
+  "tokenExpires": "2016-05-20T11:02:14.2830521Z"
 }
 ```
